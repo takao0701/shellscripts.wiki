@@ -9,3 +9,6 @@ SHUTDOWN_WAIT=45<br/>
 PROCESS_NAME=sample<br/>
 START_SHELL=runSample.sh<br/>
 STOP_SHELL=stopSample.sh<br/>
+
+# logbackup
+scripts to rotate logfile 
