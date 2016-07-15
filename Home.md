@@ -1,7 +1,7 @@
 Welcome to the shellscripts wiki!
 
 # init.d
-scripts to start, status or stop process. You just amend the following variables to get started.
+scripts to start, stop, restart or status your app. You just amend the following variables to get started.
 
 APP_USER=user<br/>
 APP_HOME="/home/user/app"<br/>
