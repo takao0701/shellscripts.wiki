@@ -1,11 +1,11 @@
 Welcome to the shellscripts wiki!
 
-init.d
+# init.d
 scripts to start, status or stop process. You just amend the following variable to get started.
 
-APP_USER=user
-APP_HOME="/home/user/app"
-SHUTDOWN_WAIT=45
-PROCESS_NAME=sample
-START_SHELL=runSample.sh
-STOP_SHELL=stopSample.sh
+APP_USER=user<br/>
+APP_HOME="/home/user/app"<br/>
+SHUTDOWN_WAIT=45<br/>
+PROCESS_NAME=sample<br/>
+START_SHELL=runSample.sh<br/>
+STOP_SHELL=stopSample.sh<br/>
